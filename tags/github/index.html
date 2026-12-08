@@ -43,7 +43,7 @@
   
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Website","@id":"https://fcbyoung.github.io","author":{"@type":"Person","name":"fcbyoung","sameAs":[]},"name":"云上书房","description":"","url":"https://fcbyoung.github.io"}</script>
-  
+  <link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
 </head>
 <body>
 
@@ -797,5 +797,21 @@
 
 
 <!-- inject -->
+<script src="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script><div id="wb-music-player"></div>
+<script>
+new APlayer({
+  container: document.getElementById('wb-music-player'),
+  fixed: true,
+  autoplay: false,
+  theme: '#3DC550',
+  listFolded: true,
+  audio: [
+    { name: 'I Want It That Way', artist: 'Backstreet Boys', url: '/music/i-want-it-that-way.mp3' },
+    { name: 'Cave In', artist: '', url: '/music/cave-in.mp3' },
+    { name: 'John Deere 316', artist: 'John Cougar Mellencamp', url: '/music/john-deere-316.mp3' },
+    { name: '寄明月', artist: 'SING女团', url: '/music/ji-ming-yue.mp3' }
+  ]
+});
+</script>
 
 </div></body></html>
