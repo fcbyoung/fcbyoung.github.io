@@ -104,3 +104,27 @@ deploy:
   type: git
   repo: git@github.com:fcbyoung/fcbyoung.github.io.git
   branch: main
+
+# 自定义注入：左下角悬浮音乐播放器（播放仓库内的音频文件）
+inject:
+  head:
+    - '<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">'
+  script:
+    - '<script src="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
+    - |
+      <div id="wb-music-player"></div>
+      <script>
+      new APlayer({
+        container: document.getElementById('wb-music-player'),
+        fixed: true,
+        autoplay: false,
+        theme: '#3DC550',
+        listFolded: true,
+        audio: [
+          { name: 'I Want It That Way', artist: 'Backstreet Boys', url: '/music/i-want-it-that-way.mp3' },
+          { name: 'Cave In', artist: '', url: '/music/cave-in.mp3' },
+          { name: 'John Deere 316', artist: 'John Cougar Mellencamp', url: '/music/john-deere-316.mp3' },
+          { name: '寄明月', artist: 'SING女团', url: '/music/ji-ming-yue.mp3' }
+        ]
+      });
+      </script>
