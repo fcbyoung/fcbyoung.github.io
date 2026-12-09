@@ -1,6 +1,6 @@
 # 侧边栏主功能导航菜单
 menubar:
-  columns: 3 # 一行多少个
+  columns: 4 # 一行多少个
   items: # 可按照自己需求增加，符合以下格式即可
     # - id: post # 页面中高亮的 menu_id
     #   theme: '#1BCDFC' # 高亮时的颜色，仅 svg 中 fill="currentColor" 时有效
@@ -21,4 +21,9 @@ menubar:
       theme: '#F44336'
       icon: https://music.163.com/favicon.ico
       title: 网易云音乐
-      url: https://music.163.com/#/user/home?id=104779064	  
+      url: https://music.163.com/#/user/home?id=104779064
+    - id: wechat
+      theme: '#3DC550'
+      icon: /wechat.png
+      title: 公众号：涂鸦radio
+      url: /wechat/
