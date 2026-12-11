@@ -2,6 +2,7 @@
 title: 如何基于github搭建个人博客
 date: 2025-09-22 15:57:29
 tags: [github,hexo]
+permalink: /about/
 
 
 ---
