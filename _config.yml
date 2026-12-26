@@ -118,23 +118,21 @@ inject:
         container: document.getElementById('wb-music-player'),
         fixed: true,
         autoplay: false,
-        theme: '#3DC550',
+        theme: '#1C3D4A',
         listFolded: true,
         audio: [
-          { name: 'Knee Socks', artist: 'Arctic Monkeys', url: '/music/knee-socks.mp3' },
-          { name: 'Beautiful Day', artist: 'U2', url: '/music/beautiful-day.mp3' },
-          { name: 'Stayin\' Alive', artist: 'Bee Gees', url: '/music/stayin-alive.mp3' },
-          { name: 'Cave In', artist: 'Owl City', url: '/music/cave-in.mp3' },
-	  { name: I Want It That Way', artist: 'Backstreet Boys', url: '/music/i-want-it-that-way.mp3' },
-          { name: 'Don\'t Look Back in Anger', artist: 'Oasis', url: '/music/dont-look-back-in-anger.mp3' },
-          { name: 'This Is How We Roll', artist: 'Florida Georgia Line & Luke Bryan', url: '/music/this-is-how-we-roll.mp3' },
-          { name: 'John Cougar, John Deere, John 3:16', artist: 'Keith Urban', url: '/music/john-deere-316.mp3' },
-          { name: '寄明月', artist: 'SING女团', url: '/music/ji-ming-yue.mp3' },
-          { name: 'I See Fire (Kygo Remix)', artist: 'Kygo & Ed Sheeran', url: '/music/i-see-fire-kygo-remix.mp3' },
-          { name: 'This I Promise You', artist: 'NSYNC', url: '/music/this-i-promise-you.mp3' },
-          { name: 'Rockstar', artist: 'Nickelback', url: '/music/rockstar.mp3' },
-          { name: 'South Beach', artist: 'Vicetone', url: '/music/south-beach.mp3' },
-          { name: 'Кар кызы җыры', artist: 'Саида Мухаметзянова', url: '/music/kar-kyzy-zhyry.mp3' }
+          { name: 'Knee Socks', artist: 'Arctic Monkeys', url: '/music/knee-socks.mp3', cover: '/music/cover.jpg' },
+          { name: 'Beautiful Day', artist: 'U2', url: '/music/beautiful-day.mp3', cover: '/music/cover.jpg' },
+          { name: 'Stayin\' Alive', artist: 'Bee Gees', url: '/music/stayin-alive.mp3', cover: '/music/cover.jpg' },
+          { name: 'Cave In', artist: 'Owl City', url: '/music/cave-in.mp3', cover: '/music/cover.jpg' },
+          { name: 'Don\'t Look Back in Anger', artist: 'Oasis', url: '/music/dont-look-back-in-anger.mp3', cover: '/music/cover.jpg' },
+          { name: 'This Is How We Roll', artist: 'Florida Georgia Line & Luke Bryan', url: '/music/this-is-how-we-roll.mp3', cover: '/music/cover.jpg' },
+          { name: 'John Cougar, John Deere, John 3:16', artist: 'Keith Urban', url: '/music/john-deere-316.mp3', cover: '/music/cover.jpg' },
+          { name: 'I See Fire (Kygo Remix)', artist: 'Kygo & Ed Sheeran', url: '/music/i-see-fire-kygo-remix.mp3', cover: '/music/cover.jpg' },
+          { name: 'This I Promise You', artist: 'NSYNC', url: '/music/this-i-promise-you.mp3', cover: '/music/cover.jpg' },
+          { name: 'Rockstar', artist: 'Nickelback', url: '/music/rockstar.mp3', cover: '/music/cover.jpg' },
+          { name: 'South Beach', artist: 'Vicetone', url: '/music/south-beach.mp3', cover: '/music/cover.jpg' },
+          { name: 'Кар кызы җыры', artist: 'Саида Мухаметзянова', url: '/music/kar-kyzy-zhyry.mp3', cover: '/music/cover.jpg' }
         ]
       });
       </script>
