@@ -105,13 +105,12 @@ deploy:
   type: git
   repo: git@github.com:fcbyoung/fcbyoung.github.io.git
   branch: main
-
 # 自定义注入：左下角悬浮音乐播放器（播放仓库内的音频文件）
 inject:
   head:
-    - '<link rel="stylesheet" href="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">'
+    - '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">'
   script:
-    - '<script src="https://gcore.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
+    - '<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>'
     - |
       <div id="wb-music-player"></div>
       <script>
@@ -122,10 +121,20 @@ inject:
         theme: '#3DC550',
         listFolded: true,
         audio: [
-          { name: 'I Want It That Way', artist: 'Backstreet Boys', url: '/music/i-want-it-that-way.mp3' },
-          { name: 'Cave In', artist: '', url: '/music/cave-in.mp3' },
-          { name: 'John Deere 316', artist: 'John Cougar Mellencamp', url: '/music/john-deere-316.mp3' },
-          { name: '寄明月', artist: 'SING女团', url: '/music/ji-ming-yue.mp3' }
+          { name: 'Knee Socks', artist: 'Arctic Monkeys', url: '/music/knee-socks.mp3' },
+          { name: 'Beautiful Day', artist: 'U2', url: '/music/beautiful-day.mp3' },
+          { name: 'Stayin\' Alive', artist: 'Bee Gees', url: '/music/stayin-alive.mp3' },
+          { name: 'Cave In', artist: 'Owl City', url: '/music/cave-in.mp3' },
+	  { name: I Want It That Way', artist: 'Backstreet Boys', url: '/music/i-want-it-that-way.mp3' },
+          { name: 'Don\'t Look Back in Anger', artist: 'Oasis', url: '/music/dont-look-back-in-anger.mp3' },
+          { name: 'This Is How We Roll', artist: 'Florida Georgia Line & Luke Bryan', url: '/music/this-is-how-we-roll.mp3' },
+          { name: 'John Cougar, John Deere, John 3:16', artist: 'Keith Urban', url: '/music/john-deere-316.mp3' },
+          { name: '寄明月', artist: 'SING女团', url: '/music/ji-ming-yue.mp3' },
+          { name: 'I See Fire (Kygo Remix)', artist: 'Kygo & Ed Sheeran', url: '/music/i-see-fire-kygo-remix.mp3' },
+          { name: 'This I Promise You', artist: 'NSYNC', url: '/music/this-i-promise-you.mp3' },
+          { name: 'Rockstar', artist: 'Nickelback', url: '/music/rockstar.mp3' },
+          { name: 'South Beach', artist: 'Vicetone', url: '/music/south-beach.mp3' },
+          { name: 'Кар кызы җыры', artist: 'Саида Мухаметзянова', url: '/music/kar-kyzy-zhyry.mp3' }
         ]
       });
       </script>
